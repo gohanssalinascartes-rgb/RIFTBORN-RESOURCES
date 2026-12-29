@@ -1,0 +1,26 @@
+name: Empaquetar recursos Roblox
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  empaquetar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Obtener lista de repositorios
+        uses: actions/checkout@v4
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Descargar repositorios publicos
+        run: python scripts/descargar.py
+      - name: Publicar ZIP descargable
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: RIFTBORN-RECURSOS-COMPLETOS
+          path: build/
+          if-no-files-found: warn
+          retention-days: 30
