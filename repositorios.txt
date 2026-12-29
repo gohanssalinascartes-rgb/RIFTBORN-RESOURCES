@@ -1,0 +1,26 @@
+# Un repositorio GitHub por línea (propietario/nombre).
+# Recursos facilitados por el usuario y otros candidatos previamente seleccionados.
+acs-r15-mod-rbx/acs-r15-mod
+Froredion/Comprehensive-NPC-System
+Swordphin/raycastHitboxRbxl
+EgoMoose/raycast-helper
+ThatGuyTHD/animation-mcp
+Chrrxs/robloxstudio-mcp
+retrospec13/waku-vfx-roblox
+VuxSussy/EasyVFX
+Kishero/CommunityFPS
+Gzeu/roblox-procedural-worlds
+TK-DZ/Roblox-IK-R15
+KanzeroG/roblox-vfx-animation
+ABF00711/Rogue-Combat-system
+animeyeeter123/r6-flipbook
+pranav-bt/Systems
+zAxn1e/axiom-hitbox
+1Axen/Secure-Cast
+dphfox/Fusion
+boatbomber/WindShake
+1Axen/SmartBone
+MadStudioRoblox/ProfileStore
+officialmmt/OpenRoblox
+Roblox/gear
+PhoenixCausesOof/awesome-roblox
